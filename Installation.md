@@ -15,6 +15,17 @@ To run the djangoctf server locally for testing, run `python manage.py runserver
 
 ***
 
+### Windows
+If you already have a proper terminal emulator (Cygwin or MinGW), just follow the instructions for Nix above. 
+
+Else:
+
+First, install Python 3.0+ from the [Python website](https://python.org/downloads/). You should use Python 3.5, as it is the most recent stable release of Python. Download and run the executable(it may prompt you for UAC). Check the box that says "Add Python to environment variables" and then click "Install now". To check that python is properly installed, execute:
+
+`python --version`
+
+in cmd.exe. 
+
 ###Troubleshooting
 If manage.py crashes, make sure that you're using Python 3 and that all dependencies are installed. On some systems when installing, you may need to explicitly invoke pip as `pip3` for pip to install the tools for Python 3. This usually happens when there are multiple versions of Python, as the system usually defaults to Python 2 for legacy purposes. 
 
