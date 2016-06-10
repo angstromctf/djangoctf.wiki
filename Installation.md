@@ -24,7 +24,11 @@ First, install Python 3.0+ from the [Python website](https://python.org/download
 
 `python --version`
 
-in cmd.exe. 
+in cmd.exe. It should say 
+
+`Python 3.x.x`
+
+where x represent some numbers. After installing Python, you need to install pip, a package manager for Python. If you downloaded Python 2 >= 2.7.9 or Python 3 >= 3.4, pip is already installed. Else, download the get-pip.py file from the [pip website](https://pip.pypa.io/en/stable/installing/).  
 
 ###Troubleshooting
 If manage.py crashes, make sure that you're using Python 3 and that all dependencies are installed. On some systems when installing, you may need to explicitly invoke pip as `pip3` for pip to install the tools for Python 3. This usually happens when there are multiple versions of Python, as the system usually defaults to Python 2 for legacy purposes. 
