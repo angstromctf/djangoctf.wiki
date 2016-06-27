@@ -42,7 +42,7 @@ where x represent some numbers. After installing Python, you need to install pip
 
 ### Configuration
 
-Configuration settings are stored in `djangoctf/settings.json`.
+Configuration settings are stored in `djangoctf/settings.json`. An example configuration file is included with djangoctf as `settings.json.example`.
 
 ###Troubleshooting
 If manage.py crashes, make sure that you're using Python 3 and that all dependencies are installed. On some systems when installing, you may need to explicitly invoke pip as `pip3` for pip to install the tools for Python 3. This usually happens when there are multiple versions of Python, as the system usually defaults to Python 2 for legacy purposes. 
