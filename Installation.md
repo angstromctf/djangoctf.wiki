@@ -19,7 +19,7 @@ Clone this repository using:
 
 `git clone git@github.com:angstromctf/djangoctf.git` for ssh. 
 
-To install all of the dependencies, open a terminal emulator of your choice and cd to the djangoctf directory. Run `sudo pip -r requirements.txt` and let this finish. You should now be able to run `python manage.py` without any errors. You'll see that this command outputs a list of possible commands. 
+To install all of the dependencies, open a terminal emulator of your choice and cd to the djangoctf directory. Run `sudo pip install -r requirements.txt` and let this finish. You should now be able to run `python manage.py` without any errors. You'll see that this command outputs a list of possible commands. 
 
 To run the djangoctf server locally for testing, run `python manage.py runserver --insecure` (--insecure enables local caching). You should now see djangoctf running on localhost:8000! 
 
